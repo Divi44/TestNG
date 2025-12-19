@@ -1,0 +1,14 @@
+<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd" >
+<suite name="LambdaTest Selenium Grid Suite" parallel="classes" thread-count="3">
+    <test name="Test_Scenarios_Matrix">
+        <parameter name="url" value="https://www.lambdatest.com/selenium-playground/"/>
+        <parameter name="browser" value="Chrome"/>
+        <parameter name="version" value="latest"/>
+        <parameter name="platform" value="Windows 10"/>
+        <classes>
+            <class name="tests.TestScenario1"/>
+            <class name="tests.TestScenario2"/>
+            <class name="tests.TestScenario3"/>
+        </classes>
+    </test>
+</suite>
